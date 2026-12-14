@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "defaultPackId": "us-commercial-16",
+  "packs": [
+    {
+      "id": "us-commercial-16",
+      "engine": "google",
+      "displayName": "Commercial 16 (美式)・Gemini TTS",
+      "speakerName": "Commercial 16 (US)",
+      "styleName": "Standard",
+      "voiceId": "en-us-commercial-16",
+      "gender": "male",
+      "accent": "en-US",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/EnglishLearning-Audio/google/us-commercial-16",
+      "credit": "Voice: Commercial 16 (US) (Google Gemini 3.8 Flash TTS)",
+      "generatedAt": "2026-12-14T14:50:18.624Z",
+      "clipCount": 3371,
+      "normalizedLufs": -16
+    },
+    {
+      "id": "us-concierge-4",
+      "engine": "google",
+      "displayName": "Concierge 4 (美式)・Gemini TTS",
+      "speakerName": "Concierge 4 (US)",
+      "styleName": "Standard",
+      "voiceId": "en-us-concierge-4",
+      "gender": "female",
+      "accent": "en-US",
+      "format": "mp3",
+      "baseUrl": "https://lukezxc123.github.io/EnglishLearning-Audio/google/us-concierge-4",
+      "credit": "Voice: Concierge 4 (US) (Google Gemini 3.8 Flash TTS)",
+      "generatedAt": "2026-12-14T14:53:02.929Z",
+      "clipCount": 3371,
+      "normalizedLufs": -16
+    }
+  ]
+}
